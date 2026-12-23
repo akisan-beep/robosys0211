@@ -1,4 +1,4 @@
-# robosys0211
+
 # battery_state_tools
 
 ROS 2のバッテリー情報をCSVファイルに記録するパッケージです。
