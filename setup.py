@@ -15,8 +15,8 @@ setup(
     ],
     install_requires=["setuptools"],
     zip_safe=True,
-    maintainer="YOUR NAME",
-    maintainer_email="YOUR EMAIL",
+    maintainer="akito",
+    maintainer_email="s25c1080qw@chibatech.ac.jp",
     description="Record ROS 2 battery state messages to CSV.",
     license="MIT",
     entry_points={

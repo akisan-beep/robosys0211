@@ -1,0 +1,6 @@
+build/
+install/
+log/
+battery.csv
+__pycache__/
+.pytest_cache/
