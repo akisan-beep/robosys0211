@@ -21,18 +21,18 @@ CSVには、ROS時刻、充電率、電圧、電流、容量、バッテリー�
 ROS 2ワークスペースの `src` ディレクトリにリポジトリをcloneします。
 
 ```bash
-mkdir -p ~/ros2_ws/src
-cd ~/ros2_ws/src
-git clone https://github.com/akisan-beep/robosys0211.git
-cd ..
-colcon build --packages-select battery_state_tools
-source install/setup.bash
+$ mkdir -p ~/ros2_ws/src
+$ cd ~/ros2_ws/src
+$ git clone https://github.com/akisan-beep/robosys0211.git
+$ cd ..
+$ colcon build --packages-select battery_state_tools
+$ source install/setup.bash
 ```
 
 ## 実行
 
 ```bash
-ros2 run battery_state_tools battery_logger
+$ ros2 run battery_state_tools battery_logger
 ```
 
 ノードを停止するには `Ctrl+C` を押します。CSVファイルは、コマンドを実行したディレクトリに `battery.csv` という名前で作成されます。
@@ -42,9 +42,9 @@ ros2 run battery_state_tools battery_logger
 実機のバッテリー情報がなくても、別の端末からテスト値を送って通信を確認できます。記録ノードを起動したまま、別の端末で次を実行してください。
 
 ```bash
-cd ~/ros2_ws
-source install/setup.bash
-ros2 topic pub --once /battery_state sensor_msgs/msg/BatteryState "{percentage: 0.7, voltage: 12.3, current: -0.2}"
+$ cd ~/ros2_ws
+$ source install/setup.bash
+$ ros2 topic pub --once /battery_state sensor_msgs/msg/BatteryState "{percentage: 0.7, voltage: 12.3, current: -0.2}"
 ```
 
 記録ノード側に充電率 `70.0%`、電圧 `12.30 V` が表示され、`battery.csv` にデータ行が追加されれば通信と記録は成功です。
@@ -54,7 +54,7 @@ ros2 topic pub --once /battery_state sensor_msgs/msg/BatteryState "{percentage: 
 リポジトリのディレクトリで実行します。
 
 ```bash
-python3 -m pytest -q
+$ python3 -m pytest -q
 ```
 
 GitHub Actionsでもpushとpull requestのたびにテストを実行します。

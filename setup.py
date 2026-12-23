@@ -1,4 +1,4 @@
-# Copyright (c) 2026 battery_state_tools contributors
+# Copyright (c) 2026 Akito Hanawa
 # SPDX-License-Identifier: MIT
 
 from setuptools import setup
@@ -15,7 +15,7 @@ setup(
     ],
     install_requires=["setuptools"],
     zip_safe=True,
-    maintainer="akito",
+    maintainer="Akito Hanawa",
     maintainer_email="s25c1080qw@chibatech.ac.jp",
     description="Record ROS 2 battery state messages to CSV.",
     license="MIT",

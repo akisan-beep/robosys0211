@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 battery_state_tools contributors
+# Copyright (c) 2026 Akito Hanawa
 # SPDX-License-Identifier: MIT
 
 import rclpy

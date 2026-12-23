@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
-<!-- Copyright (c) 2026 battery_state_tools contributors; SPDX-License-Identifier: MIT -->
+<!-- Copyright (c) 2026 Akito Hanawa; SPDX-License-Identifier: MIT -->
 <package format="3">
   <name>battery_state_tools</name>
   <version>0.1.0</version>
   <description>Record ROS 2 battery state messages to CSV.</description>
-  <maintainer email="s25c1080qw@chibatech.ac.jp">akito</maintainer>
+  <maintainer email="s25c1080qw@chibatech.ac.jp">Akito Hanawa</maintainer>
   <license>MIT</license>
   <buildtool_depend>ament_python</buildtool_depend>
   <exec_depend>rclpy</exec_depend>
