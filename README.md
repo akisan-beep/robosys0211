@@ -15,6 +15,7 @@ CSVには、ROS時刻、充電率、電圧、電流、容量、バッテリー�
 - ROS 2（`rclpy` と `sensor_msgs` が利用できる環境）
 - `colcon`
 - Python 3
+- 動作確認環境：ROS 2 Jazzy、Ubuntu 24.04.5 LTS、Python 3.12.3
 
 ## ビルド
 
